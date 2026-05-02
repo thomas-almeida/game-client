@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tile:hover {
+  transform: scale(1.1) !important;
+  border: 4px solid rgba(221, 221, 221, 0.959) !important;
+}
+
+@keyframes pulse-custom {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.animate-pulse-custom {
+  animation: pulse-custom var(--tw-animation-duration, 1s) var(--tw-animation-iteration-count, infinite);
+}
